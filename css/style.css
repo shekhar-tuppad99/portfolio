@@ -216,3 +216,27 @@ body{overflow-x:hidden}
         height: 720px;
     }
 }
+
+/* Contact page video background */
+.video-background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    pointer-events: none;
+}
+
+body:has(.video-background) {
+    background: transparent !important;
+}
+
+body:has(.video-background)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(225, 248, 255, 0.48);
+    z-index: -1;
+    pointer-events: none;
+}
