@@ -280,3 +280,35 @@ body:has(.video-background) footer,
 body:has(.video-background) .footer {
     background: transparent !important;
 }
+
+
+/* =========================================
+   SHEKHAR - HOMEPAGE PROFILE PHOTO
+========================================= */
+
+.profile-photo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    .profile-photo {
+        max-width: 360px;
+        height: 380px;
+    }
+}
