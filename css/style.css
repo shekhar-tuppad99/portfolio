@@ -312,3 +312,38 @@ body:has(.video-background) .footer {
         height: 380px;
     }
 }
+@media (max-width: 640px) {
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        background: rgba(255, 255, 255, 0.97);
+        padding: 10px 20px;
+        border: 1px solid #e9e9e9;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        z-index: 100;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 14px 5px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+
+    .menu-toggle {
+        cursor: pointer;
+        position: relative;
+        z-index: 101;
+    }
+}
